@@ -1,0 +1,114 @@
+{
+  "subject_name": "Advanced Machine Learning",
+  "total_subject_hours": 45,
+  "prerequisites": [
+    "Probability concepts",
+    "Calculus",
+    "Linear algebra",
+    "Basic python programming."
+  ],
+  "modules": [
+    {
+      "module_number": 1,
+      "module_name": "Machine learning foundation",
+      "module_hours": 5,
+      "submodules": [
+        {
+          "submodule_number": "1.1",
+          "submodule_name": "ML Fundamentals",
+          "submodule_hours": null,
+          "topics": [
+            "What is Machine Learning?",
+            "Types of learning",
+            "Applications",
+            "Bias",
+            "Variance",
+            "Overfitting",
+            "Underfitting",
+            "Cross validation and feature engineering",
+            "Gradient descent learning algorithm and its variations"
+          ]
+        }
+      ]
+    },
+    {
+      "module_number": 2,
+      "module_name": "Deep learning fundamentals",
+      "module_hours": 10,
+      "submodules": [
+        {
+          "submodule_number": "2.1",
+          "submodule_name": "Deep Learning Core Concepts",
+          "submodule_hours": null,
+          "topics": [
+            "Mathematical foundations of deep learning & neural network playground",
+            "Learning rates and data normalization",
+            "Activation functions",
+            "Optimizers",
+            "Regularization",
+            "Dropout",
+            "Momentum & Batch Norm",
+            "Neural Nets-Deep Vs Shallow Networks- deep multi-layer perceptron"
+          ]
+        }
+      ]
+    },
+    {
+      "module_number": 3,
+      "module_name": "Deep Learning Architecture",
+      "module_hours": 10,
+      "submodules": [
+        {
+          "submodule_number": "3.1",
+          "submodule_name": "CNN and RNN",
+          "submodule_hours": null,
+          "topics": [
+            "Convolutional Neural Networks: Convolution, pooling operations, basic CNN architecture and image classification using CNN.",
+            "Recurrent Neural Networks: RNN introduction, difference between feed forward and RNN, forward, backward propagation in RNN & Vanishing/Exploding gradient problem.",
+            "Long Short Term Memory: LSTM gates, forward, backward propagation in LSTM."
+          ]
+        }
+      ]
+    },
+    {
+      "module_number": 4,
+      "module_name": "Deep learning for NLP",
+      "module_hours": 10,
+      "submodules": [
+        {
+          "submodule_number": "4.1",
+          "submodule_name": "NLP Techniques",
+          "submodule_hours": null,
+          "topics": [
+            "NLP introduction",
+            "Text preprocessing techniques",
+            "Text representation (one hot encoding, bag of N grams, TFIDF features)",
+            "Word Embedding - word2vec model",
+            "Text generation",
+            "Seq2Seq models (Encoder decoder architecture)"
+          ]
+        }
+      ]
+    },
+    {
+      "module_number": 5,
+      "module_name": "Machine learning case studies",
+      "module_hours": 10,
+      "submodules": [
+        {
+          "submodule_number": "5.1",
+          "submodule_name": "Applications",
+          "submodule_hours": null,
+          "topics": [
+            "Churn Analysis and Prediction",
+            "Sentiment Analysis or Topic Mining from New York Times",
+            "Customer Segmentation and Value",
+            "Netflix Movie Recommendation System",
+            "Image & text classification using TensorFlow & PyTorch",
+            "Transfer learning with Pre-trained CNN using TenserFlow"
+          ]
+        }
+      ]
+    }
+  ]
+}
