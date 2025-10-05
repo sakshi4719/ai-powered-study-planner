@@ -1,0 +1,214 @@
+{
+  "subject_name": "Applied Data Science",
+  "total_subject_hours": 45,
+  "prerequisites": [
+    "Students are expected to have basic knowledge of algorithms and programming experience."
+  ],
+  "modules": [
+    {
+      "module_number": 1,
+      "module_name": "Introduction to Applied Data Science and Data Scraping Process",
+      "module_hours": 10,
+      "submodules": [
+        {
+          "submodule_number": "1.1",
+          "submodule_name": "Introduction to Applied Data Science",
+          "submodule_hours": null,
+          "topics": [
+            "What is Data Science?",
+            "Big Data and Data Science",
+            "Datafication - Current landscape of perspectives",
+		    "Skill sets needed and various application areas",
+            "Challenges and skill sets needed and various applications areas"
+          ]
+        },
+        {
+          "submodule_number": "1.2",
+          "submodule_name": "Business Impact",
+          "submodule_hours": null,
+          "topics": [
+            "Impact of applying Data Science in business scenario",
+            "Introduction to need of estimation and validation for added value due to data science"
+          ]
+        },
+        {
+          "submodule_number": "1.3",
+          "submodule_name": "Mathematical Foundations",
+          "submodule_hours": null,
+          "topics": [
+            "Introduction to the mathematical foundations required for data science",
+            "Statistical Inference: Populations and samples, Statistical modeling, Probability distribution, Fitting a model Normal Distribution",
+            "Skewness and Kurtosis",
+            "Heteroskedasticity",
+            "Descriptive Statistics",
+            "Higher-Order Moments",
+            "Matrices",
+            "Maximum-likelihood",
+            "Introduction to Brownian Motions",
+            "Monte Carlo"
+          ]
+        },
+        {
+          "submodule_number": "1.4",
+          "submodule_name": "Data Scrapping and Wrangling",
+          "submodule_hours": null,
+          "topics": [
+            "Data Scrapping: Introduction, Need, Sources, Web Scrapping, Scrapping of Images",
+            "Data Wrangling",
+            "ETL Process",
+            "Data Munging"
+          ]
+        }
+      ]
+    },
+    {
+      "module_number": 2,
+      "module_name": "Exploratory Data Analysis",
+      "module_hours": 8,
+      "submodules": [
+        {
+          "submodule_number": "2.1",
+          "submodule_name": "EDA Process and Tools",
+          "submodule_hours": null,
+          "topics": [
+            "Exploratory Data Analysis and the Data Science Process",
+            "Basic tools (plots, graphs and summary statistics) of EDA",
+            "Measuring similarity and dissimilarity"
+          ]
+        },
+        {
+          "submodule_number": "2.2",
+          "submodule_name": "Data Preprocessing",
+          "submodule_hours": null,
+          "topics": [
+            "Why Preprocessing?",
+            "Data Cleaning",
+            "Data Integration",
+            "Data Reduction: Attribute subset selection, Histograms, Clustering and Sampling",
+            "Data Transformation & Data Discretization: Normalization, Binning, Histogram Analysis and Concept hierarchy generation"
+          ]
+        },
+        {
+          "submodule_number": "2.3",
+          "submodule_name": "Case Study",
+          "submodule_hours": null,
+          "topics": [
+            "The Data Science Process: Case Study on Online E-Commerce Dataset"
+          ]
+        }
+      ]
+    },
+    {
+      "module_number": 3,
+      "module_name": "Machine Learning Algorithms - Regression",
+      "module_hours": 5,
+      "submodules": [
+        {
+          "submodule_number": "3.1",
+          "submodule_name": "Regression",
+          "submodule_hours": null,
+          "topics": [
+            "Introduction to Machine learning",
+            "Linear Regression",
+            "Building model",
+            "Model Diagnostic"
+          ]
+        },
+        {
+          "submodule_number": "3.2",
+          "submodule_name": "Mathematical Foundations",
+          "submodule_hours": null,
+          "topics": [
+            "Multiple Linear regression",
+            "Logistic Regression"
+          ]
+        },
+        }
+      ]
+    },
+    {
+      "module_number": 4,
+      "module_name": "Machine Learning Algorithms: Classification",
+      "module_hours": 12,
+      "submodules": [
+        {
+          "submodule_number": "4.1",
+          "submodule_name": "Classification Models",
+          "submodule_hours": null,
+          "topics": [
+            "Decision Trees",
+            "Naive Bayes theorem",
+            "Bayes Classifier",
+            "Rule-Based Classification",
+            "Bayesian Belief networks",
+            "CART",
+            "Random Forests",
+            "k-Nearest Neighbors (k-NN)",
+            "Hidden Markov Models",
+            "Support Vector Machines"
+          ]
+        },
+        {
+          "submodule_number": "4.2",
+          "submodule_name": "Dimensionality Reduction Techniques",
+          "submodule_hours": null,
+          "topics": [
+            "Principal Component Analysis",
+            "Independent Component Analysis",
+            "Singular value decomposition"
+          ]
+        },
+        {
+          "submodule_number": "4.3",
+          "submodule_name": "Model Evaluation and Selection",
+          "submodule_hours": null,
+          "topics": [
+            "Metrics",
+            "Confusion Matrix",
+            "Precision and Recall",
+            "Accuracy",
+            "False Positives",
+            "Techniques to Improve Classification Accuracy"
+          ]
+        }
+      ]
+    },
+    {
+      "module_number": 5,
+      "module_name": "Machine Learning Algorithms: Clustering",
+      "module_hours": 10,
+      "submodules": [
+        {
+          "submodule_number": "5.1",
+          "submodule_name": "Cluster Analysis",
+          "submodule_hours": null,
+          "topics": [
+            "Basic Concepts",
+            "Partitioning Methods: KMeans, KMediods, Hierarchical methods (Agglomerative)",
+            "Expectation Maximization Algorithm",
+            "Radial Basis functions"
+          ]
+        },
+        {
+          "submodule_number": "5.2",
+          "submodule_name": "Cost Functions",
+          "submodule_hours": null,
+          "topics": [
+            "How to Minimize cost function",
+            "Coefficients of determination"
+          ]
+        },
+        {
+          "submodule_number": "5.3",
+          "submodule_name": "Text Processing",
+          "submodule_hours": null,
+          "topics": [
+            "Introduction Text processing, plain and simple",
+            "Text Classification",
+            "Text Summarization"
+          ]
+        }
+      ]
+    }
+  ]
+}

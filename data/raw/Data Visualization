@@ -1,0 +1,171 @@
+{
+  "subject_name": "Data Visualization",
+  "total_subject_hours": 45,
+  "prerequisites": [
+    "Basics of statistics",
+    "database and data analysis"
+  ],
+  "modules": [
+    {
+      "module_number": 1,
+      "module_name": "Introduction data visualization",
+      "module_hours": 10,
+      "submodules": [
+        {
+          "submodule_number": "1.1",
+          "submodule_name": "Introduction to data visualization and storytelling",
+          "submodule_hours": null,
+          "topics": [
+            "Introduction to data visualization and its need",
+            "Data analysis lifecycle",
+            "A Visual Revolution, Various types of visualization with its best practices",
+            "From Visualization to Visual Data Storytelling: An Evolution, From Visual to Story: Bridging the Gap"
+          ]
+        },
+        {
+          "submodule_number": "1.2",
+          "submodule_name": "Data Fundamentals",
+          "submodule_hours": null,
+          "topics": [
+            "Data Fundamentals",
+            "Collecting data",
+            "Preparing Data"
+          ]
+        }
+      ]
+    },
+    {
+      "module_number": 2,
+      "module_name": "Design principles and various charts/plots",
+      "module_hours": 6,
+      "submodules": [
+        {
+          "submodule_number": "2.1",
+          "submodule_name": "Gestalt Design principles",
+          "submodule_hours": null,
+          "topics": [
+            "Gestalt Design principles"
+          ]
+        },
+        {
+          "submodule_number": "2.2",
+          "submodule_name": "Data cleaning using Excel",
+          "submodule_hours": null,
+          "topics": [
+            "Data cleaning using Excel"
+          ]
+        },
+        {
+          "submodule_number": "2.3",
+          "submodule_name": "Introduction to various chart/ plots and its interpretation",
+          "submodule_hours": null,
+          "topics": [
+            "The Bar Chart",
+            "The Line Chart",
+            "The Pie and Donut Charts",
+            "The Scatter Plot",
+            "The Packed Bubble Chart",
+            "Box plot",
+            "The Treemap",
+            "Plotting of PDF"
+          ]
+        }
+      ]
+    },
+    {
+      "module_number": 3,
+      "module_name": "Storytelling and Multivariate displays",
+      "module_hours": 10,
+      "submodules": [
+        {
+          "submodule_number": "3.1",
+          "submodule_name": "Storytelling Multivariate displays",
+          "submodule_hours": null,
+          "topics": [
+            "The Science of Storytelling",
+            "The Power of Stories",
+            "Context in Action",
+            "Exploratory versus Explanatory Analysis",
+            "Structuring Stories",
+            "Audience Analysis for Storytelling",
+            "Steps to Visual Data Storytelling",
+            "The Important Role of Feedback"
+          ]
+        },
+        {
+          "submodule_number": "3.2",
+          "submodule_name": "Graphical Perception",
+          "submodule_hours": null,
+          "topics": [
+            "Graphical Perception"
+          ]
+        }
+      ]
+    },
+    {
+      "module_number": 4,
+      "module_name": "Geospatial displays",
+      "module_hours": 9,
+      "submodules": [
+        {
+          "submodule_number": "4.1",
+          "submodule_name": "Geospatial display types",
+          "submodule_hours": null,
+          "topics": [
+            "The Heat Map",
+            "Maps",
+            "Connecting to Geographic Data",
+            "Assigning Geographic Roles",
+            "Creating Geographic Hierarchies",
+            "Proportional Symbol Maps",
+            "Choropleth Map"
+          ]
+        }
+      ]
+    },
+    {
+      "module_number": 5,
+      "module_name": "Dashboards, interactive and animated displays",
+      "module_hours": 10,
+      "submodules": [
+        {
+          "submodule_number": "5.1",
+          "submodule_name": "Visual Design Building Blocks and Dashboard Creation",
+          "submodule_hours": null,
+          "topics": [
+            "Color",
+            "Stepped Color",
+            "Reversed Color",
+            "Color Effects",
+            "Opacity",
+            "Mark Borders",
+            "Halos Mark",
+            "The Truth about Red and Green",
+            "Lines",
+            "Formatting Grid Lines, Zero Lines, and Drop Lines",
+            "Formatting Borders",
+            "Formatting, Shading, and Banding",
+            "Shapes",
+            "Shape Marks Card",
+            "Custom Shapes",
+            "Timelines",
+            "Bar Charts Bar-in- Visualizations",
+            "Likert",
+            "Lollipop Charts",
+            "Word Clouds",
+            "Create dashboard",
+            "Working with dashboard"
+          ]
+        },
+        {
+          "submodule_number": "5.2",
+          "submodule_name": "Any other tool for visualization",
+          "submodule_hours": null,
+          "topics": [
+            "Any other tool for visualization"
+          ]
+        }
+      ]
+    }
+  ]
+}

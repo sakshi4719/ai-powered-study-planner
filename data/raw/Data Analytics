@@ -1,0 +1,174 @@
+{
+  "subject_name": "Data Analytics",
+  "total_subject_hours": 45,
+  "prerequisites": [
+    "Concepts of DBMS",
+    "Data Mining",
+    "Knowledge of basic Machine Learning algorithms and programming language (C/C++/Java/Python)."
+  ],
+  "modules": [
+    {
+      "module_number": 1,
+      "module_name": "Introduction to Data Analytics",
+      "module_hours": 5,
+      "submodules": [
+        {
+          "submodule_number": "1.1",
+          "submodule_name": "Fundamentals of Data Analytics",
+          "submodule_hours": null,
+          "topics": [
+            "Introduction to Data Analytics",
+            "Different types of data analytics: Descriptive analytics, Diagnostics Analytics, Predictive analytics, Prescriptive analytics"
+          ]
+        }
+      ]
+    },
+    {
+      "module_number": 2,
+      "module_name": "Data Analytics in GIS",
+      "module_hours": 10,
+      "submodules": [
+        {
+          "submodule_number": "2.1",
+          "submodule_name": "Introduction to GIS",
+          "submodule_hours": null,
+          "topics": [
+            "Introduction to GIS", 
+            "Definition of GIS",
+            "Evolution of GIS",
+            "Components of GIS"
+          ]
+        },
+        {
+          "submodule_number": "2.2",
+          "submodule_name": "Data Models",
+          "submodule_hours": null,
+          "topics": [
+            "Vector Data Model: Topology, Non topological Vector models, Attribute Data in GIS, Attribute Data Entry, Vector Data Query, Manipulation of Fields and Attribute Data",
+            "Raster Data Model: Elements of Raster Data Model, Types of Raster Data, Raster Data Structure, Raster Data Query, Data Compression, Data Conversion, Integration of Raster and Vector data"
+          ]
+        },
+        {
+          "submodule_number": "2.3",
+          "submodule_name": "Terrain Analysis",
+          "submodule_hours": null,
+          "topics": [
+            "Terrain Analysis: Data for Terrain Mapping and Analysis",
+            "Terrain Mapping, Slope and Aspect, Surface curvature",
+            "Raster vs TIN",
+            "View shed and Water shed analysis"
+          ]
+        },
+        {
+          "submodule_number": "2.4",
+          "submodule_name": "GIS Application Case Study",
+          "submodule_hours": null,
+          "topics": [
+            "A real world problem and its step by step procedure using open source software tools."
+          ]
+        }
+      ]
+    },
+    {
+      "module_number": 3,
+      "module_name": "Graph Analytics",
+      "module_hours": 10,
+      "submodules": [
+        {
+          "submodule_number": "3.1",
+          "submodule_name": "Social Network Analysis",
+          "submodule_hours": null,
+          "topics": [
+            "Introduction to the Social Network",
+            "Clustering of Social-Network Graphs",
+            "Direct Discovery of Communities"
+          ]
+        },
+        {
+          "submodule_number": "3.2",
+          "submodule_name": "Graph Properties and Algorithms",
+          "submodule_hours": null,
+          "topics": [
+            "Partitioning of Graphs",
+            "Finding Overlapping Communities",
+            "Simrank",
+            "Counting Triangles",
+            "Neighborhood Properties of Graphs"
+          ]
+        }
+      ]
+    },
+    {
+      "module_number": 4,
+      "module_name": "Time series Analytics and forecasting",
+      "module_hours": 10,
+      "submodules": [
+        {
+          "submodule_number": "4.1",
+          "submodule_name": "Time Series Fundamentals",
+          "submodule_hours": null,
+          "topics": [
+            "Introduction",
+            "Finding and Wrangling Time Series Data",
+            "Exploratory Data Analysis for Time Series",
+            "Simulating Time Series Data",
+            "Storing Temporal Data"
+          ]
+        },
+        {
+          "submodule_number": "4.2",
+          "submodule_name": "Forecasting Methods",
+          "submodule_hours": null,
+          "topics": [
+            "Statistical Models for Time Series",
+            "State Space Models for Time Series",
+            "Forecasting methods",
+            "Testing for randomness",
+            "Regression based trend model",
+            "Random walk model",
+            "Moving average forecast",
+            "Exponential smoothing forecast",
+            "Seasonal models"
+          ]
+        }
+      ]
+    },
+    {
+      "module_number": 5,
+      "module_name": "Data analytics in Health Care Systems",
+      "module_hours": 10,
+      "submodules": [
+        {
+          "submodule_number": "5.1",
+          "submodule_name": "Electronic Health Records (EHR)",
+          "submodule_hours": null,
+          "topics": [
+            "Introduction, Components of HER", 
+            "Benefits of EHR",
+            "Barrier to Adopting HER challenges"
+          ]
+        },
+        {
+          "submodule_number": "5.2",
+          "submodule_name": "Mining Sensor Data",
+          "submodule_hours": null,
+          "topics": [
+            "Mining Sensor Data in Medical Informatics",
+            "Challenges in Healthcare Data Analysis",
+            "Sensor Data Mining Applications"
+          ]
+        },
+        {
+          "submodule_number": "5.3",
+          "submodule_name": "NLP for Clinical Text",
+          "submodule_hours": null,
+          "topics": [
+            "Natural Language Processing and data mining for clinical text data", 
+            "Mining Information from Clinical Text", 
+            "Challenges of Processing Clinical Reports",
+            "Clinical Applications"          ]
+        }
+      ]
+    }
+  ]
+}

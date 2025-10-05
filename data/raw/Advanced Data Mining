@@ -1,0 +1,107 @@
+{
+  "subject_name": "Advanced Data mining",
+  "total_subject_hours": 35,
+  "prerequisites": [
+    "Data mining"
+  ],
+  "modules": [
+    {
+      "module_number": 1,
+      "module_name": "Data mining Introduction",
+      "module_hours": 3,
+      "submodules": [
+        {
+          "submodule_number": "1.1",
+          "submodule_name": "Data mining fundamentals",
+          "submodule_hours": null,
+          "topics": [
+            "Data mining process",
+            "Different types of data representation",
+            "Different types of knowledge mined",
+            "Common data mining tasks",
+            "Distributed computing solution for data mining and applications"
+          ]
+        }
+      ]
+    },
+    {
+      "module_number": 2,
+      "module_name": "Incremental Datamining and Stream mining",
+      "module_hours": 6,
+      "submodules": [
+        {
+          "submodule_number": "2.1",
+          "submodule_name": "Incremental and Stream mining algorithms",
+          "submodule_hours": null,
+          "topics": [
+            "Incremental algorithms for mining frequent patterns",
+            "Characteristics of Streaming Data",
+            "Issues and Challenges",
+            "Streaming Data Mining Algorithms"
+          ]
+        }
+      ]
+    },
+    {
+      "module_number": 3,
+      "module_name": "Mining complex structures",
+      "module_hours": 10,
+      "submodules": [
+        {
+          "submodule_number": "3.1",
+          "submodule_name": "Tree and Graph Mining",
+          "submodule_hours": null,
+          "topics": [
+            "Mining trees- Tree Model Guided Framework",
+            "TMG framework for mining ordered & unordered subtrees",
+            "Tree Mining Applications",
+            "Mining maximal and closed frequent trees",
+            "Tree mining application",
+            "Mining Graphs- Approaches to graph mining",
+            "Mining social-network graph"
+          ]
+        }
+      ]
+    },
+    {
+      "module_number": 4,
+      "module_name": "Text mining & Web Search",
+      "module_hours": 8,
+      "submodules": [
+        {
+          "submodule_number": "4.1",
+          "submodule_name": "Text and Web Mining Techniques",
+          "submodule_hours": null,
+          "topics": [
+            "Text Classification",
+            "Vector Space Model",
+            "Flat and Hierarchical Clustering",
+            "Web search: Crawling & Indexing",
+            "Hyperlink Analysis",
+            "Page Rank algorithm",
+            "Web Search and Information Retrieval",
+            "Application: Query Recommender System"
+          ]
+        }
+      ]
+    },
+    {
+      "module_number": 5,
+      "module_name": "Sequence mining & Multivariate and Time series mining",
+      "module_hours": 8,
+      "submodules": [
+        {
+          "submodule_number": "5.1",
+          "submodule_name": "Sequence and Time Series Mining",
+          "submodule_hours": null,
+          "topics": [
+            "Sequence Mining- Characteristics of Sequence Data, Problem Modeling, Sequential Pattern Discovery, Timing Constraints",
+            "Applications in Bioinformatics",
+            "Multivariate and Time series mining- Importance of Multivariate and Time series data, Sources of MVTS data",
+            "Mining MVTS data: Sign Language Data, Agro-meteorological Data"
+          ]
+        }
+      ]
+    }
+  ]
+}
