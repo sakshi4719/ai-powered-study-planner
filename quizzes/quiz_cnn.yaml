@@ -1,0 +1,79 @@
+- question: What is a key characteristic of the architecture of a ConvNet?
+  options:
+    - It is designed to take advantage of the 3D structure of an input image.
+    - It is comprised solely of fully connected layers.
+    - It is designed to take advantage of the 2D structure of an input image.
+    - It uses a combination of convolutional and recurrent neural networks.
+  correct_index: 2
+
+- question: What is a common component found in the architecture of a ConvNet?
+  options:
+    - A recurrent layer
+    - A pooling step
+    - A fully connected layer
+    - A batch normalization layer
+  correct_index: 1
+
+- question: Which of the following is NOT an example of a ConvNet mentioned in the context?
+  options:
+    - LeNet
+    - AlexNet
+    - ZFNet
+    - Random Forest
+  correct_index: 3
+
+- question: What is the primary purpose of a pooling step in a ConvNet?
+  options:
+    - To increase the spatial resolution of the input image
+    - To reduce the spatial resolution of the input image and reduce the number of parameters
+    - To increase the number of fully connected layers
+    - To decrease the number of convolutional layers
+  correct_index: 1
+
+- question: What is the primary difference between a ConvNet and a standard multilayer neural network?
+  options:
+    - The number of layers
+    - The type of activation function used
+    - The architecture of the network is designed to take advantage of the 2D structure of an input image
+    - The use of convolutional vs fully connected layers
+  correct_index: 3
+
+- question: Which of the following is a benefit of using a ConvNet?
+  options:
+    - It allows for more complex models
+    - It reduces the number of parameters in the model
+    - It increases the spatial resolution of the input image
+    - It decreases the number of layers in the model
+  correct_index: 1
+
+- question: What is the primary purpose of a convolutional layer in a ConvNet?
+  options:
+    - To perform fully connected computations on the input data
+    - To extract features from the input image by scanning it with learnable filters
+    - To apply a pooling step to the input data
+    - To apply an activation function to the input data
+  correct_index: 1
+
+- question: Which of the following is NOT a characteristic of a ConvNet?
+  options:
+    - It can be used for image classification tasks
+    - It uses one or more convolutional layers followed by fully connected layers
+    - It requires a large amount of labeled training data
+    - It is always trained using stochastic gradient descent
+  correct_index: 2
+
+- question: What is the primary challenge that ConvNets aim to address in image classification tasks?
+  options:
+    - The problem of overfitting
+    - The problem of underfitting
+    - The problem of classifying images with varying sizes and orientations
+    - The problem of extracting features from the input image
+  correct_index: 4
+
+- question: Which of the following is a type of ConvNet mentioned in the context?
+  options:
+    - ResNet
+    - LeNet
+    - AlexNet
+    - GoogLeNet
+  correct_index: 0

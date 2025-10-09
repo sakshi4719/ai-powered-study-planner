@@ -82,5 +82,5 @@ else:
 
     vectorstore.persist() 
 
-    print("\n🎉 Text ingestion complete! The vector store is ready for RAG.")
+    print("\nText ingestion complete! The vector store is ready for RAG.")
     print(f"Data saved to: {os.path.abspath(PERSIST_DIR)}")
