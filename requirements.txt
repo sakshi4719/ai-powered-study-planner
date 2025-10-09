@@ -18,3 +18,5 @@ sentence-transformers
 keybert 
 transformers 
 torch
+faiss-gpu
+faiss-cpu

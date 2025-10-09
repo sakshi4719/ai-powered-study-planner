@@ -74,6 +74,7 @@ def save_documents(documents, output_directory):
     print("--- Saving Complete ---")
 
 def main():
+# run from (venv) sakshi@mintpad:~/Documents/ly/rag-study-assistant/src/data_processing
     raw_data_directory = '../../data/raw'
     processed_data_directory = '../../data/processed'
 

@@ -14,7 +14,6 @@ from langchain.text_splitter import RecursiveCharacterTextSplitter
 from langchain.prompts import PromptTemplate
 from langchain.chains import LLMChain
 
-
 # --- 0. CONFIGURATION ---
 # IMPORTANT: Ensure Ollama is running locally and the model is pulled (e.g., 'ollama pull llama3')
 OLLAMA_MODEL = "llama3" 

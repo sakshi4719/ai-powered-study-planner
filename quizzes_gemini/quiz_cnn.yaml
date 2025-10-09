@@ -1,0 +1,140 @@
+- question: Which fundamental characteristic describes a Convolutional Neural Network (ConvNet) as a type of artificial neural network?
+  options:
+    - It is primarily a recurrent neural network.
+    - It operates as a generative adversarial network.
+    - It is a type of feed-forward artificial neural network.
+    - It functions as an unsupervised clustering network.
+  correct_index: 2
+- question: The architecture of a ConvNet is specifically engineered to leverage which inherent property of its typical input?
+  options:
+    - The temporal dependency of sequential data.
+    - The one-dimensional linear structure of text.
+    - The 2D spatial structure of an input image.
+    - The abstract symbolic representation of data points.
+  correct_index: 2
+- question: A ConvNet is architecturally composed of which sequence of layer types?
+  options:
+    - Only fully connected layers, followed by recurrent layers.
+    - One or more convolutional layers (often with pooling) followed by one or more fully connected layers.
+    - Recurrent layers integrated with generative layers.
+    - Solely pooling layers preceding dense layers.
+  correct_index: 1
+- question: In a ConvNet's architecture, where is a 'pooling step' most commonly found, according to the description?
+  options:
+    - Exclusively after the final fully connected layer.
+    - As an optional component within or after convolutional layers.
+    - Only at the very beginning of the network, before any convolutional processing.
+    - It is a mandatory step before any fully connected layers but never after convolutional layers.
+  correct_index: 1
+- question: The fully connected layers within a ConvNet are described as being analogous to those found in what other type of neural network?
+  options:
+    - A recurrent neural network.
+    - A generative adversarial network.
+    - A standard multilayer neural network.
+    - A spiking neural network.
+  correct_index: 2
+- question: According to the provided context, which of the listed CNN architectures was introduced earliest?
+  options:
+    - AlexNet
+    - LeNet
+    - ZFNet
+    - VGG
+  correct_index: 1
+- question: Which CNN architecture, among those listed, was introduced in the year 2012?
+  options:
+    - LeNet
+    - ZFNet
+    - AlexNet
+    - GoogLeNet
+  correct_index: 2
+- question: The ZFNet architecture was introduced in which specific year?
+  options:
+    - 2012
+    - 2013
+    - 2014
+    - 2015
+  correct_index: 1
+- question: Which two distinct CNN architectures were both introduced in the year 2014, according to the provided case studies?
+  options:
+    - AlexNet and ResNet
+    - LeNet and ZFNet
+    - VGG and GoogLeNet
+    - GoogLeNet and AlexNet
+  correct_index: 2
+- question: In what year was the ResNet architecture, a notable CNN example, introduced?
+  options:
+    - 2012
+    - 2013
+    - 2014
+    - 2015
+  correct_index: 3
+- question: What is the full name of the prominent challenge mentioned in the context, often associated with the advancement of CNNs?
+  options:
+    - The Visual Recognition Challenge
+    - The ImageNet Scale Recognition Challenge
+    - The Large Scale Visual Recognition Challenge
+    - The ImageNet Large Scale Visual Recognition Challenge
+  correct_index: 3
+- question: The term "Visual Recognition" in the challenge name "ImageNet Large Scale Visual Recognition Challenge" primarily implies a focus on what type of task?
+  options:
+    - Text generation and understanding.
+    - Audio processing and speech recognition.
+    - Image classification and object identification.
+    - Time-series forecasting.
+  correct_index: 2
+- question: Based on the provided context, which of the following is NOT listed as a specific CNN architecture case study?
+  options:
+    - AlexNet
+    - Transformer
+    - VGG
+    - ResNet
+  correct_index: 1
+- question: The architecture of a ConvNet is designed to take advantage of the 2D structure of an input primarily for what type of data?
+  options:
+    - Audio signals
+    - Text documents
+    - Image data
+    - Tabular data
+  correct_index: 2
+- question: Which of the following statements accurately describes the relationship between convolutional layers and pooling steps in a ConvNet?
+  options:
+    - Pooling steps always precede convolutional layers.
+    - Pooling is an optional step often associated with convolutional layers.
+    - Convolutional layers only appear after all pooling steps are completed.
+    - Pooling and convolutional layers are mutually exclusive in a ConvNet.
+  correct_index: 1
+- question: Considering the provided timeline, which CNN architecture immediately followed AlexNet in its introduction year?
+  options:
+    - LeNet
+    - GoogLeNet
+    - ZFNet
+    - ResNet
+  correct_index: 2
+- question: The description states that fully connected layers in a ConvNet are "as in a standard multilayer neural network." This implies they perform a similar function to layers found in what type of network?
+  options:
+    - Networks without any hidden layers.
+    - Networks primarily designed for sequential data processing.
+    - General purpose, densely connected neural networks.
+    - Networks that only use unsupervised learning.
+  correct_index: 2
+- question: Which year saw the introduction of both VGG and GoogLeNet architectures?
+  options:
+    - 2012
+    - 2013
+    - 2014
+    - 2015
+  correct_index: 2
+- question: Among the listed architectures, which one was introduced between AlexNet and VGG chronologically?
+  options:
+    - LeNet
+    - ResNet
+    - ZFNet
+    - GoogLeNet
+  correct_index: 2
+- question: Which sequence of CNN architectures is presented in strict chronological order of their introduction, according to the provided context?
+  options:
+    - LeNet (1998), ZFNet (2013), GoogLeNet (2014), ResNet (2015)
+    - AlexNet (2012), LeNet (1998), VGG (2014), ZFNet (2013)
+    - ZFNet (2013), VGG (2014), GoogLeNet (2014), ResNet (2015)
+    - ResNet (2015), AlexNet (2012), LeNet (1998), GoogLeNet (2014)
+  correct_index: 2
